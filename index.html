@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maio Amarelo App</title>
+
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#111">
+</head>
+
+<body>
+
+
+<div class="start-screen" id="startScreen">
+
+    <div class="start-box">
+
+        <div class="icon">🎗️</div>
+
+        <h1>Maio Amarelo</h1>
+
+        <p>
+            Escolha um desafio sobre trânsito seguro
+        </p>
+
+        <div class="menu-buttons">
+
+            <button id="quizBtn">
+                ❓ QUIZ
+            </button>
+
+            <button id="memoryBtn">
+                🧠 MEMÓRIA
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<div class="quiz-container hidden" id="game">
+
+    <div class="score" id="score">
+        Pontuação: 0
+    </div>
+    <h2 id="question"></h2>
+    <div id="answers"></div>
+    <button class="back-btn" id="quizBack">
+        ⬅ Voltar
+    </button>
+
+    <div class="road-container">
+
+        <div class="progress-bar" id="progressBar"></div>
+
+        <div class="finish-line"></div>
+
+        <div class="road"></div>
+
+        <div class="car" id="car">
+            <img src="https://cdn-icons-png.flaticon.com/512/744/744465.png">
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="memory-screen hidden" id="memoryScreen">
+
+    <div class="game-container">
+
+        <h2>🧠 Jogo da Memória</h2>
+
+        <div class="controls">
+
+            <button id="memoryRestart">
+                🔄 Reiniciar
+            </button>
+
+            <button id="memoryBack">
+                ⬅ Voltar
+            </button>
+
+        </div>
+
+        <div class="game-board"></div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
